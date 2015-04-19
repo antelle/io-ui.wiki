@@ -1,5 +1,5 @@
 Minimal supported versions to run apps are:
-- Windows XP SP3 / IE6 SP2
+- Windows XP sp3 / IE6 sp2
 - Mac OS X 10.7 Lion / Safari 5.1
 - Ubuntu 14 / webkit-gtk 2.3
 
