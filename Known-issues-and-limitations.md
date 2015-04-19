@@ -5,3 +5,9 @@ Issues and not implemented features that will be fixed:
 * context menu cannot be customized
 * drag-drop has not yet been implemented
 * window.close, window.open do nothing
+* there's no way to prevent window close
+* debug builds
+
+Not planned / discussed:
+* CEF downloading on Mac OS X and Linux
+* devtools
