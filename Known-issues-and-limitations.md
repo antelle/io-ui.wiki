@@ -1,1 +1,7 @@
-something
+Issues and not implemented features that will be fixed:
+* CEF download is not implemented
+* cannot change icon and description from package script, without app recompile
+* Ctrl+keydown events are not generated for IE for keys `L`, `N`, `O`, `+`, `-`, `0`
+* context menu cannot be customized
+* drag-drop has not yet been implemented
+* window.close, window.open do nothing
