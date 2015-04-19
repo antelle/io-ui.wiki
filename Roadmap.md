@@ -10,7 +10,7 @@ Jun 2015
 
 ## v1.0
 Jul-Aug 2015
-- more refined packaging, changing icon, description, ... etc
-- custom node.js builds
+- more refined packaging, changing icon, description, ... 
+- custom node.js builds: debug, unpacked, without ssl, io.js, ...
 - advanced menu config
 - localization
