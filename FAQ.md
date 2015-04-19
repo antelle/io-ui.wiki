@@ -1,9 +1,9 @@
+##### What is total redistributable app size?
 
-
-##### IE under Windows? not webkit/blink/gecko/...?
-Webkit is >30MB compressed there's no way to make it smaller; if it's ok for you, node-webkit or other projects using webkit will be more suitable. 
-Project authors' opinion is that in modern operating systems built-in browsers are pretty good and does't require too much browser-specific hacks.  
-When implemented, if installed IE version is old (you specify minimal version in config), webkit (actually, Chrome Embedded Framework) will be downloaded automatically.  
+- Windows: 2.0 MB
+- Mac: 3.1 MB
+- Linux: 3.9 MB
+- +size of your javascript app content zipped
 
 ##### Which browser engine will be used?
 Latest version installed on user's computer:  
@@ -12,12 +12,10 @@ Latest version installed on user's computer:
 - Mac: [WebKit](http://en.wikipedia.org/wiki/Safari_version_history#Version_compatibility)
 - Linux: WebKit-Gtk (I haven't found a compatibility table, if you get one, please let me know)
 
-##### What is total redistributable app size?
-
-- Windows: 2.0 MB
-- Mac: 3.1 MB
-- Linux: 3.9 MB
-- +size of your javascript app content zipped
+##### IE under Windows? not webkit/blink/gecko/...?
+Webkit is >30MB compressed there's no way to make it smaller; if it's ok for you, node-webkit or other projects using webkit will be more suitable. 
+Project authors' opinion is that in modern operating systems built-in browsers are pretty good and does't require too much browser-specific hacks.  
+When implemented, if installed IE version is old (you specify minimal version in config), webkit (actually, Chrome Embedded Framework) will be downloaded automatically.  
 
 ##### What if the browser is too old?
 Later, CEF will be downloaded; now the user will see 'Unsupported' window.
