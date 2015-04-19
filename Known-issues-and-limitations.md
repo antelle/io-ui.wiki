@@ -1,6 +1,6 @@
 You can find complete list of issues [here](https://github.com/antelle/io-ui/issues).
 
-Issues and not implemented features that will be fixed:
+Some important major issues and not implemented features that will be resolved:
 * CEF download is not implemented
 * cannot change icon and description from package script, without app recompile
 * Ctrl+keydown events are not generated for IE for keys `L`, `N`, `O`, `+`, `-`, `0`
