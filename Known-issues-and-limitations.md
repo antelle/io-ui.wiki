@@ -1,3 +1,5 @@
+You can find complete list of issues [here](https://github.com/antelle/io-ui/issues).
+
 Issues and not implemented features that will be fixed:
 * CEF download is not implemented
 * cannot change icon and description from package script, without app recompile
