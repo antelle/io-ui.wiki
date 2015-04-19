@@ -1,1 +1,36 @@
-FAQ page
+
+
+##### IE under Windows? not webkit/blink/gecko/...?
+Webkit is >30MB compressed there's no way to make it smaller; if it's ok for you, node-webkit or other projects using webkit will be more suitable. 
+Project authors' opinion is that in modern operating systems built-in browsers are pretty good and does't require too much browser-specific hacks.  
+When implemented, if installed IE version is old (you specify minimal version in config), webkit (actually, Chrome Embedded Framework) will be downloaded automatically.  
+
+##### Which browser engine will be used?
+Latest version installed on user's computer:  
+
+- Windows: [Internet Explorer](http://en.wikipedia.org/wiki/Internet_Explorer_versions#Windows)  
+- Mac: [WebKit](http://en.wikipedia.org/wiki/Safari_version_history#Version_compatibility)
+- Linux: WebKit-Gtk (I haven't found a compatibility table, if you get one, please let me know)
+
+##### What is total redistributable app size?
+
+- Windows: 2.0 MB
+- Mac: 3.1 MB
+- Linux: 3.9 MB
+- +size of your javascript app content zipped
+
+##### What if the browser is too old?
+Later, CEF will be downloaded; now the user will see 'Unsupported' window.
+
+##### What is app startup time?
+It varies and starts from 200ms. First run could be slower because of browser engine initialization. Detailed time spendings are profiled and described on [performance](https://github.com/antelle/io-ui/wiki/Startup-sequence-and-timings) wiki page.
+
+##### No x64 on Windows?
+By our opinion, there's no point to have x64 javascript apps for this project. x86 is chosen because built executable is smaller. However it's possible to build for x64.
+
+##### Where can I find output of console.log and console.error?
+Run the app with stdout and stderr attached to somewhere, like:
+
+- `app >stdout.txt 2>stderr.txt` 
+- `app 2>&1 | grep .` (unix)
+- `app 2>&1 | findstr .` (windows)
