@@ -1,0 +1,1 @@
+Minimal system requirements to run apps.
