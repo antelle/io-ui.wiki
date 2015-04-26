@@ -5,7 +5,6 @@ Jun 2015
 - standard menus (file, edit, ...)
 - file open/save dialogs
 - drag-drop
-- window.open/close (discussed)
 - fullscreen
 - [(full list for 0.1)](https://github.com/antelle/io-ui/milestones/v0.1)
 
