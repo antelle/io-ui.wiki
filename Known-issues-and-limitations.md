@@ -10,6 +10,6 @@ Some important major issues and not implemented features that will be resolved:
 * debug builds
 
 Not planned / discussed:
-* it's not possible to create an app without main window, or with several main windows
+* it's not possible to create an app without main window
 * CEF downloading on Mac OS X and Linux
 * devtools
