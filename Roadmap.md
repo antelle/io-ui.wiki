@@ -7,7 +7,7 @@ Jun 2015
 - drag-drop
 - window.open/close (discussed)
 - fullscreen
-- [full list](https://github.com/antelle/io-ui/milestones/v0.1)
+- [(full list for 0.1)](https://github.com/antelle/io-ui/milestones/v0.1)
 
 ## v1.0
 Jul-Aug 2015
@@ -15,4 +15,4 @@ Jul-Aug 2015
 - custom node.js builds: debug, unpacked, without ssl, io.js, ...
 - advanced menu config
 - localization
-- [full list](https://github.com/antelle/io-ui/milestones/v1.0)
+- [(full list for 1.0)](https://github.com/antelle/io-ui/milestones/v1.0)
