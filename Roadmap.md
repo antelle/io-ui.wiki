@@ -13,6 +13,5 @@ Jun 2015
 Jul-Aug 2015
 - more refined packaging, changing icon, description, ... 
 - custom node.js builds: debug, unpacked, without ssl, io.js, ...
-- advanced menu config
 - localization
 - [(full list for 1.0)](https://github.com/antelle/io-ui/milestones/v1.0)
