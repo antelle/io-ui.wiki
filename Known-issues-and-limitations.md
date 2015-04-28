@@ -3,9 +3,9 @@ You can find complete list of issues [here](https://github.com/antelle/io-ui/iss
 Some important major issues and not implemented features that will be resolved:
 * CEF download is not implemented
 * cannot change icon and description from package script, without app recompile
-* Ctrl+keydown events are not generated for IE for keys `L`, `N`, `O`, `+`, `-`, `0`
+* Ctrl+keydown events are not generated for IE for keys `L`, `N`, `O`, `+`, `-`
 * context menu cannot be customized
-* window.close, window.open do nothing
+* window.open does nothing
 * there's no way to prevent window close
 * debug builds
 
