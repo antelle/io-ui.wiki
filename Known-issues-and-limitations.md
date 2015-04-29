@@ -6,7 +6,6 @@ Some important major issues and not implemented features that will be resolved:
 * Ctrl+keydown events are not generated for IE for keys `L`, `N`, `O`, `+`, `-`
 * context menu cannot be customized
 * window.open does nothing
-* there's no way to prevent window close
 * debug builds
 
 Not planned / discussed:
