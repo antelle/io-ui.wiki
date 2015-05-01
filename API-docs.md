@@ -113,7 +113,7 @@ win.onMessage = function(data) {
 
 # ui.Server
 
-You don't have to create it manually, however there's such possibility.
+You don't have to create it manually because it's started in `ui.run`, however there's such possibility.
 
 ```javascript
 var srv = new ui.Server({
