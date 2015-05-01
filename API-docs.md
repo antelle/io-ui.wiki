@@ -130,6 +130,8 @@ srv.backend = function(req, res) {
 
 # ui.App
 
+Default app is created in `ui.run` also but as a server, it can be created manually.
+
 ```javascript
 var app = new ui.App({
   
