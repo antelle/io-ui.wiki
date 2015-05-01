@@ -81,7 +81,7 @@ win.navigate('http://example.com'); // go to absolute url
 win.postMessage({ hello: 'world' }, function(result) { }); // post message to window (backend.onMessage) 
 // show file selection dialog
 win.selectFile({
-  open: true, // open or save
+  open: true, // true: 'open' dialog; false: 'save' dialog
   title: 'Dialog title',
   dirs: true, // select directories instead of files
   ext: ['js', 'md', '*'], // optional: extension filter; '*' denotes that the user is able to select all files
