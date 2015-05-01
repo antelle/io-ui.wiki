@@ -113,6 +113,8 @@ win.onMessage = function(data) {
 
 # ui.Server
 
+You don't have to create it manually, however there's such possibility.
+
 ```javascript
 var srv = new ui.Server({
   basePath: '.', // document root
