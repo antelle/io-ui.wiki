@@ -13,12 +13,18 @@ app.server.backend = function (req, res) { /*serve*/ }
 # ui
 
 ```javascript
-var ui = require('ui'); // load the module
-ui.version; // 3-part module version string, e.g. 0.0.1
-ui.engine.name; // engine name; one of the following: 'msie', 'webkitgtk', 'webkit'
-ui.engine.version; // engine version, 3 or 4 parts separated by dot, e.g. 6.0.2
-ui.alert('message', ui.ALERT_INFO); // show simple alert message box
-ui.getPerfStat(); // returns performance stats array; by default, this is printed to stdout on startup
+// load the module
+var ui = require('ui');
+// 3-part module version string, e.g. 0.0.1
+ui.version;
+// engine name; one of the following: 'msie', 'webkitgtk', 'webkit'
+ui.engine.name;
+// engine version, 3 or 4 parts separated by dot, e.g. 6.0.2
+ui.engine.version;
+// show simple alert message box
+ui.alert('message', ui.ALERT_INFO);
+// returns performance stats array; by default, this is printed to stdout on startup
+ui.getPerfStat();
 ```
 
 # ui.Window
@@ -64,6 +70,25 @@ var win = new ui.Window({
     // under Mac OS X, About item will be in app menu instead on help
     { title: '&Help' },
   ]
+});
+
+// methods
+win.show(); // show the window
+win.close(); // close the window
+win.move(left, top, width, height); // move and resize; only numbers are supported
+win.navigate('relative-url'); // open a document from build-in server
+win.navigate('http://example.com'); // go to absolute url
+win.postMessage({ hello: 'world' }, function(result) { }); // post message to window (backend.onMessage) 
+// show file selection dialog
+win.selectFile({
+  open: true, // open or save
+  title: 'Dialog title',
+  dirs: true, // select directories instead of files
+  ext: ['js', 'md', '*'], // optional: extension filter; '*' denotes that the user is able to select all files
+  multiple: true, // allow multiple selection
+  complete: function(files) {
+    // files is an array with user selection, or null if the dialog was cancelled 
+  }
 });
 
 // events
