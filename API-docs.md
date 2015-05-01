@@ -155,7 +155,9 @@ app.server; // internal server
 app.window; // main window
 ```
 
-# front-end (used in browser scripts)
+# front-end
+
+Browser scripts should use this for server communication:
 
 ```javascript
 // post message to server
