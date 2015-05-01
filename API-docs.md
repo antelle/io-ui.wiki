@@ -143,7 +143,8 @@ Default app is created in `ui.run` also but as a server, it can be created manua
 var app = new ui.App({
   url: '/', // default url
   server: { /* server config, see above */},
-  window: { /* window config, see above */ }
+  window: { /* window config, see above */ },
+  support: { /* browser support, see above */ }
 });
 // start the app
 app.run();
