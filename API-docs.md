@@ -140,6 +140,6 @@ var app = new ui.App({
 });
 // start the app
 app.run();
-// convert relative url of the internal server to absolute
+// convert relative url of the internal server to absolute one
 app.resolveUrl('/path/to/file.html');
 ```
