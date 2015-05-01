@@ -157,7 +157,7 @@ app.window; // main window
 
 # front-end
 
-Browser scripts should use this for server communication:
+Browser scripts should use `backend` object for server communication:
 
 ```javascript
 // post message to server
