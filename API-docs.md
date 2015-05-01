@@ -5,7 +5,10 @@ var ui = require('ui');
 var app = ui.run({ // returns an instance of ui.App (see below)
   url: '/',
   server: { /* server config */ },
-  window: { /* window config */ }
+  window: { /* window config */ },
+  support: { // minimal supported engine versions
+    msie: "6.0.2", webkit: "533.16", webkitgtk: "2.3"
+  }
 });
 app.server.backend = function (req, res) { /*serve non-static content*/ };
 app.window.onMessage = function(data) { /*handle message*/ };
