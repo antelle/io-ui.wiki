@@ -155,11 +155,11 @@ app.server; // internal server
 app.window; // main window
 ```
 
-# front-end
+# front-end (used in browser scripts)
 
 ```javascript
 // post message to server
-`backend.postMessage({ some: 'data' }, function(response) {  });`
+backend.postMessage({ some: 'data' }, function(response) {  });
 // subscribe to server messages
-`backend.onMessage = function(data) { return someResponse; };`
+backend.onMessage = function(data) { return someResponse; };
 ```
