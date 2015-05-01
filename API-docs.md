@@ -158,7 +158,7 @@ app.window; // main window
 
 # front-end
 
-Browser scripts should use `backend` object for server communication. Sent messages are serialized to JSON and responses are deserialized back (JSON.parse and JSON.serialize polyfills are injected for IE6-7); for now, it's not possible to pass an object reference, callback function, promise, DOM element, etc... only plain data is supported.
+Browser scripts should use `backend` object for server communication. Sent messages are serialized to JSON and responses are deserialized back; for now, it's not possible to pass an object reference, callback function, promise, DOM element, etc... only plain data is supported.
 
 ```javascript
 // post message to server
