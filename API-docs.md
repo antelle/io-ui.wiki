@@ -9,7 +9,7 @@ var app = ui.run({ // returns an instance of ui.App (see below)
   },
   window: { // window config, see below
   },
-  support: { // minimal supported engine versions
+  support: { // minimal supported browser engine versions
     msie: "6.0.2", webkit: "533.16", webkitgtk: "2.3"
   }
 });
