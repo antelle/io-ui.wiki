@@ -109,3 +109,27 @@ win.onMessage = function(data) {
   return { processed: true };
 };
 ```
+
+
+# ui.Server
+
+```javascript
+var srv = new ui.Server({
+  basePath: '.', // document root
+  index: 'index.html', // directory index page
+  host: '127.0.0.1' // host to listen
+});
+
+// properties
+srv.backend = function(req, res) {
+ // serve request if no matching file has been found
+};
+```
+
+# ui.App
+
+```javascript
+var app = new ui.App({
+  
+});
+```
