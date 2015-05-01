@@ -154,3 +154,12 @@ app.resolveUrl('/path/to/file.html');
 app.server; // internal server
 app.window; // main window
 ```
+
+# front-end
+
+```javascript
+// post message to server
+`backend.postMessage({ some: 'data' }, function(response) {  });`
+// subscribe to server messages
+`backend.onMessage = function(data) { return someResponse; };`
+```
