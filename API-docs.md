@@ -47,7 +47,7 @@ var win = new ui.Window({
   topmost: false,
   // window opacity, 0..1
   opacity: 1,
-  // STATE_NORMAL, STATE_FULLSCREEN, STATE_HIDDEN, WINDOW_STATE_MAXIMIZED, WINDOW_STATE_MINIMIZED
+  // STATE_NORMAL, STATE_FULLSCREEN, STATE_HIDDEN, STATE_MAXIMIZED, STATE_MINIMIZED
   state: ui.Window.STATE_NORMAL,
   // menu config (if menu is required)
   menu: [
