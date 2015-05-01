@@ -7,7 +7,8 @@ var app = ui.run({
     server: { /* server config */ },
     window: { /* window config */ }
 });
-app.server.backend = function (req, res) { /*serve*/ }
+app.server.backend = function (req, res) { /*serve*/ };
+app.window.onMessage = function(data) { /*handle*/ };
 ```
 
 # ui
