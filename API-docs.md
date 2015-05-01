@@ -44,7 +44,8 @@ var win = new ui.Window({
   state: ui.Window.STATE_NORMAL,
   // menu config (if menu is required)
   menu: [
-    // some menus are predefined and will already have items in it: File->Exit, Edit->..., Help->About
+    // some menus are predefined and will already have items in it:
+    // File->Exit, Edit->Undo-Redo-Cut-Copy-Paste-Select, Help->About
     // don't add these items manually
     // here's how to include Edit menu:
     { title: '&Edit' },
