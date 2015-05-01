@@ -114,6 +114,7 @@ win.onMessage = function(data) {
 # ui.Server
 
 You don't have to create it manually because it's started in `ui.run`, however there's such possibility.
+Default server is created with `ui.Server.createDefault`, it's started on pseudo-random port and tries several ports until one is available.
 
 ```javascript
 var srv = new ui.Server({
