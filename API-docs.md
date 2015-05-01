@@ -10,7 +10,7 @@ var app = ui.run({
 app.server.backend = function (req, res) { /*serve*/ }
 ```
 
-# ui module
+# ui
 
 ```javascript
 var ui = require('ui'); // load the module
@@ -55,6 +55,7 @@ var win = new ui.Window({
       title: 'Another top menu',
       items: [
         { title: '&Item' }, // just a submenu item
+        { title: 'Item2', id: 'my-menu-id' }, // menu with id, you will get it back in 'menu' event
         { type: ui.Window.MENU_TYPE_SEPARATOR }, // menu separator
         { title: 'Action', callback: function () { } } // menu with callback
       ]
@@ -64,4 +65,14 @@ var win = new ui.Window({
     { title: '&Help' },
   ]
 });
+
+// events
+win.on('ready', function() { }); // window is ready to show
+win.on('closing', function(e) { e.cancel = true; }); // window is closing; you can prevent it
+win.on('closed', function() {  }); // window has closed
+win.on('state', function(newState) {  }); // window state has changed
+win.on('resize', function(width, height) {  }); // window has been resized
+win.on('move', function(left, top) {  }); // window has been moved
+win.on('documentComplete', function() {  }); // HTML document is complete
+win.on('menu', function(id, title) {  }); // menu has been triggered
 ```
