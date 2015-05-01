@@ -4,7 +4,9 @@
 var ui = require('ui');
 var app = ui.run({ // returns an instance of ui.App (see below)
   url: '/',
-  server: { /* server config, see below */ },
+  server: { /* server config, see below */
+    basePath: "app"
+  },
   window: { /* window config, see below */ },
   support: { // minimal supported engine versions
     msie: "6.0.2", webkit: "533.16", webkitgtk: "2.3"
