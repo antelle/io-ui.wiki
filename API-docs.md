@@ -100,4 +100,11 @@ win.on('resize', function(width, height) {  }); // window has been resized
 win.on('move', function(left, top) {  }); // window has been moved
 win.on('documentComplete', function() {  }); // HTML document is complete
 win.on('menu', function(id, title) {  }); // menu has been triggered
+
+// properties
+win.onMessage = function(data) {
+  // message posted from browser with backend.postMessage
+  // handle it and return result, don't throw errors here for now
+  return { processed: true };
+};
 ```
