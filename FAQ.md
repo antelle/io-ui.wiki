@@ -19,7 +19,7 @@ On old Windows, if installed IE version is old (you specify minimal version in c
 
 ##### What if the browser is too old?
 On Windows, [Chrome Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef) will be downloaded. On other operating systems the user will see 'Unsupported' alert.
-It's up to you, to configure what is 'too old' browser.
+It's up to you, to configure what is 'too old' browser (`support` option).
 
 ##### What is app startup time?
 It varies and starts from 200ms. First run could be slower because of browser engine initialization. Detailed time spendings are profiled and described on [performance](https://github.com/antelle/io-ui/wiki/Startup-sequence-and-timings) wiki page.
