@@ -4,6 +4,7 @@
 var ui = require('ui');
 var app = ui.run({ // returns an instance of ui.App (see below)
   url: '/',
+  cef: { url: 'http://.../cef-release-{platform}-{arch}-{ver}.zip' }, // optional, see below
   server: { // server config, see below
     basePath: "app"
   },
@@ -142,6 +143,9 @@ Default app is created in `ui.run` also but as a server, it can be created manua
 ```javascript
 var app = new ui.App({
   url: '/', // default url
+  // if you want to add your own CDN for faster download of CEF engine for windows.
+  // by default, this will be used (speed and stability is not guaranteed though): https://dl.bintray.com/antelle/io-ui/
+  cef: { url: 'http://.../cef-release-{platform}-{arch}-{ver}.zip' },
   server: { /* server config, see above */},
   window: { /* window config, see above */ },
   support: { /* browser support, see above */ }
