@@ -14,11 +14,11 @@ Latest version installed on user's computer:
 
 ##### IE under Windows? not webkit/blink/gecko/...?
 Webkit is >30MB compressed there's no way to make it smaller; if it's ok for you, node-webkit or other projects using webkit will be more suitable. 
-Project authors' opinion is that in modern operating systems built-in browsers are pretty good and does't require too much browser-specific hacks.  
-When implemented, if installed IE version is old (you specify minimal version in config), webkit (actually, Chrome Embedded Framework) will be downloaded automatically.  
+Project author's opinion is that in modern operating systems built-in browsers are pretty good and does't require too much browser-specific hacks.  
+On old Windows, if installed IE version is old (you specify minimal version in config), webkit (actually, Chrome Embedded Framework) will be downloaded automatically.  
 
 ##### What if the browser is too old?
-Later, CEF will be downloaded; now the user will see 'Unsupported' window.
+On Windows, [Chrome Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef) will be downloaded. On other operating systems the user will see 'Unsupported' alert.
 
 ##### What is app startup time?
 It varies and starts from 200ms. First run could be slower because of browser engine initialization. Detailed time spendings are profiled and described on [performance](https://github.com/antelle/io-ui/wiki/Startup-sequence-and-timings) wiki page.
