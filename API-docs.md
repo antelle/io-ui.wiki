@@ -29,8 +29,6 @@ ui.version;
 ui.engine.name;
 // engine version, 3 or 4 parts separated by dot, e.g. 6.0.2
 ui.engine.version;
-// show simple alert message box
-ui.alert('message', ui.ALERT_INFO);
 // returns performance stats array; by default, this is printed to stdout on startup
 ui.getPerfStat();
 ```
@@ -115,6 +113,12 @@ win.onMessage = function(data) {
   // handle it and return result, don't throw errors here for now
   return { processed: true };
 };
+
+// static methods
+// show simple alert message box
+ui.Window.alert('hello', ui.Window.ALERT_INFO);
+// show question alert
+var ok = ui.Window.alert('do this?', ui.Window.ALERT_QUESTION);
 ```
 
 
