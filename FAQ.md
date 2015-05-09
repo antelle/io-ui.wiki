@@ -48,4 +48,4 @@ Run the app with stdout and stderr attached to somewhere, like:
   - working demo which crashes  
 3. [check](https://github.com/antelle/io-ui/issues) if such issue already exists; if it does not, post a new one  
 
-If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you. In case this failure is critical to you, write me an email about priority fix (but please be aware, this will not be free).
+If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you. In case this failure is critical (or CRITICAL, or F*****G CRITICAL!11) to you, write me an email about paid priority bug fix.
