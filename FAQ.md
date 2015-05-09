@@ -44,6 +44,7 @@ Run the app with stdout and stderr attached to somewhere, like:
   - installed system browser version
   - app version
   - console output and app exit code
-  - actions which lead to failure   
+  - actions which lead to failure  
+  - working app content demo  
 
 If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you.
