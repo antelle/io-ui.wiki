@@ -48,4 +48,7 @@ Run the app with stdout and stderr attached to somewhere, like:
   - working demo which crashes  
 3. [check](https://github.com/antelle/io-ui/issues) if such issue already exists; if it does not, post a new one  
 
-If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you. In case this failure is critical (or CRITICAL, or F*****G BLOCKER!11) to you, write me an email about paid priority bug fix.
+If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you.
+
+##### Do I have to redistribute the licence with my app?
+Yes.
