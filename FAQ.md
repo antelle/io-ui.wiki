@@ -39,12 +39,13 @@ Run the app with stdout and stderr attached to somewhere, like:
 
 ##### The app has crashed. What should I do?
 1. review console output and app exit code
-2. if it's still unclear, post an issue with detailed description which must include: 
+2. if it's still unclear, please collect the following information: 
   - OS version with service packs
   - installed system browser version
   - app version
   - console output and app exit code
   - actions which lead to failure  
   - working demo which crashes  
+3. [check](https://github.com/antelle/io-ui/issues) if such issue already exists; if not, post a new one  
 
 If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you.
