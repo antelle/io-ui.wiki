@@ -46,6 +46,6 @@ Run the app with stdout and stderr attached to somewhere, like:
   - console output and app exit code
   - actions which lead to failure  
   - working demo which crashes  
-3. [check](https://github.com/antelle/io-ui/issues) if such issue already exists; if not, post a new one  
+3. [check](https://github.com/antelle/io-ui/issues) if such issue already exists; if it does not, post a new one  
 
 If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you.
