@@ -4,4 +4,6 @@ Here's app startup diagram:
 Reference timings (printed at startup):  
 `0,0,0,0,1,31,32,40,45,53,55,55,89,126,141,155,187,211,236,257,305`
 
-Timings are in milliseconds; the order of this array is defined by [`UI_PERF_EVENT`](https://github.com/antelle/io-ui/blob/master/src/perf-trace/perf-trace.h) enum.
+Timings are in milliseconds; the order of this array is defined by [`UI_PERF_EVENT`](https://github.com/antelle/io-ui/blob/master/src/perf-trace/perf-trace.h) enum.  
+
+These timings are provided for reference only, they have been collected on modern double-core laptop with average performance.  
