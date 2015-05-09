@@ -149,6 +149,7 @@ var app = new ui.App({
   url: '/', // default url
   // if you want to add your own CDN for faster download of CEF engine for windows.
   // by default, this will be used (speed and stability is not guaranteed though): https://dl.bintray.com/antelle/io-ui/
+  // to completely disable, pass { cef: { url: null } }
   cef: { url: 'http://.../cef-release-{platform}-{arch}-{ver}.zip' },
   server: { /* server config, see above */},
   window: { /* window config, see above */ },
