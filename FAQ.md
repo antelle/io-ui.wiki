@@ -1,6 +1,6 @@
 ##### What is total redistributable app size?
 
-- Windows: 2.0 MB
+- Windows: 2.1 MB
 - Mac: 3.1 MB
 - Linux: 3.9 MB
 - +size of your javascript app content zipped
