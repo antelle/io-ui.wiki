@@ -36,3 +36,14 @@ Run the app with stdout and stderr attached to somewhere, like:
 - `app >stdout.txt 2>stderr.txt` 
 - `app 2>&1 | grep .` (unix)
 - `app 2>&1 | findstr .` (windows)
+
+##### The app has crashed. What should I do?
+1. review console output and app exit code
+2. if it's still unclear, post an issue with detailed description which must include: 
+  - OS version with service packs
+  - installed system browser version
+  - app version
+  - console output and app exit code
+  - actions which lead to failure   
+
+If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you.
