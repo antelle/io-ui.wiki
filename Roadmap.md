@@ -1,6 +1,6 @@
 ## v0.1
 
-May 11, 2015
+May 2015
 - CEF downloading for old Windows
 - standard menus (file, edit, ...)
 - file open/save dialogs
