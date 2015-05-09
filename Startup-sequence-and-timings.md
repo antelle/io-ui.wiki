@@ -6,4 +6,4 @@ Reference timings (printed at startup):
 
 Timings are in milliseconds; the order of this array is defined by [`UI_PERF_EVENT`](https://github.com/antelle/io-ui/blob/master/src/perf-trace/perf-trace.h) enum.  
 
-These timings are provided for reference only, they have been collected on modern double-core macbook with average performance. This is what you may expect. If your app timings are significantly slower even on subsequent startups, most probably this denotes a configuration trouble, your app startup time or improper API usage.  
+These timings are provided for reference only, they have been collected on modern double-core computer with average performance. This is what you may expect. If your app timings are significantly slower even on subsequent startups, most probably this denotes a configuration trouble, your app startup time or improper API usage.  
