@@ -118,7 +118,7 @@ win.onMessage = function(data) {
 // show simple alert message box
 ui.Window.alert('hello', ui.Window.ALERT_INFO);
 // show simple erro alert message box
-ui.Window.alert('hello', ui.Window.ALERT_ERROR);
+ui.Window.alert('err', ui.Window.ALERT_ERROR);
 ```
 
 
