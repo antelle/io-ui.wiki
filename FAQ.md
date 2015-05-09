@@ -45,6 +45,6 @@ Run the app with stdout and stderr attached to somewhere, like:
   - app version
   - console output and app exit code
   - actions which lead to failure  
-  - working app content demo  
+  - working demo which crashes  
 
 If providing this information is impossible, the issue will be rejected; in such cases, please contact project authors to investigate the issue with you.
