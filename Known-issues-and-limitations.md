@@ -3,7 +3,7 @@ You can find complete list of issues [here](https://github.com/antelle/io-ui/iss
 Some important major issues and not implemented features that will be resolved:
 * cannot change icon and description from package script, without app recompile
 * Ctrl+keydown events are not generated for IE for keys `L`, `N`, `O`, `+`, `-`
-* context menu cannot be customized
+* no context menu  
 * window.open does nothing
 * debug builds
 
