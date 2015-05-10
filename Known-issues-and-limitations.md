@@ -6,8 +6,8 @@ Some important major issues and not implemented features that will be resolved:
 * no context menu  
 * window.open does nothing
 * debug builds
+* no way to create an app without main window  
 
 Not planned / discussed:
-* it's not possible to create an app without main window
 * CEF downloading on Mac OS X and Linux
 * devtools
