@@ -10,5 +10,5 @@ First production-ready stable release
 Q4 2015  
 - advanced menu configuration
 - custom node.js builds  
-- proxy support; requests and response filters  
+- proxy support; request and response filters  
 - debuggers support  
