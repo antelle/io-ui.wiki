@@ -38,7 +38,7 @@ Run the app with stdout and stderr attached to somewhere, like:
 - `app 2>&1 | findstr .` (windows)
 
 ##### The app has crashed. What should I do?
-1. review console output and app exit code
+1. review console output 
 2. if it's still unclear, please collect the following information: 
   - OS version with service packs
   - installed system browser version
