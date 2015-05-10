@@ -1,5 +1,5 @@
 ## v1.0
-Jul 2015
+Jul 2015  
 First production-ready stable release
 - more refined packaging, changing icon, description, ... 
 - localization
