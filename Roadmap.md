@@ -5,3 +5,10 @@ First production-ready stable release
 - localization
 - bugfixes
 - [(full list for 1.0)](https://github.com/antelle/io-ui/issues?q=milestone%3Av1.0)
+
+## v1.1
+Q4 2015  
+- advanced menu configuration
+- custom node.js builds  
+- work in browser mode, requests and response filters  
+- debuggers support  
