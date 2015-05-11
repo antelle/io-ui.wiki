@@ -11,4 +11,5 @@ Q4 2015
 - advanced menu configuration
 - custom node.js builds  
 - proxy support; request and response filters  
+- website app mode  
 - debuggers support  
