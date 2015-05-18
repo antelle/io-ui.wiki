@@ -6,5 +6,5 @@ Minimal supported versions to run apps are:
 However, you can specify higher browser requirements for your app.  
 The app has not been tested on OS below that.
 
-Latest versions that have been tested are Windows 10 Insider Preview and Mac OS X Yosemite.  
+Latest versions that have been tested are Windows 10 and Mac OS X Yosemite.  
 The app is compatible with retina displays on Mac and Windows.  
